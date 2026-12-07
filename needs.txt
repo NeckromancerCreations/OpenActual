@@ -1,0 +1,2 @@
+VLC (64 bit)|file:%ProgramW6432%\VideoLAN\VLC\libvlc.dll|winget:VideoLAN.VLC
+Edge WebView2|reg:SOFTWARE\Microsoft\EdgeUpdate\Clients\{F3017226-FE2A-4295-8BDF-00C3A9A7E4C5}|winget:Microsoft.EdgeWebView2Runtime
